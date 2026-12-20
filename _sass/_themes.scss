@@ -57,9 +57,9 @@ html[data-theme='dark'] {
   --global-accent-color: #{$nus-orange};
   --global-hover-color: #{lighten($nus-orange, 15%)};
   --global-hover-text-color: #{$grey-color-dark};
-  --global-footer-bg-color: #{$nus-blue};
-  --global-footer-text-color: #{$grey-color-light};
-  --global-footer-link-color: #{$white-color};
+  --global-footer-bg-color: #{$nus-orange};
+  --global-footer-text-color: #{$grey-color-dark};
+  --global-footer-link-color: #{$black-color};
   --global-distill-app-color: #{$grey-color-light};
   --global-divider-color: #424246;
   --global-card-bg-color: #{$grey-900};
@@ -76,6 +76,11 @@ html[data-theme='dark'] {
   --global-danger-block-bg: #ffe0e0;
   --global-danger-block-text: #600;
   --global-danger-block-title: #c00;
+
+  footer.fixed-bottom a:hover {
+    color: var(--global-footer-link-color);
+    text-decoration: underline;
+  }
 
   .fa-sun {
     padding-left: 10px;
