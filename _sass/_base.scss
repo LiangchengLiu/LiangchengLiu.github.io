@@ -39,7 +39,7 @@ table.table a {
   color: var(--global-theme-color);
 
   &:hover {
-    color: var(--global-theme-color);
+    color: var(--global-hover-color);
     text-decoration: underline;
   }
 
@@ -215,6 +215,7 @@ blockquote {
 
 .navbar {
   box-shadow: none;
+  border-top: 3px solid var(--global-accent-color);
   border-bottom: 1px solid var(--global-divider-color);
   background-color: var(--global-bg-color);
   opacity: 0.95;
@@ -420,7 +421,7 @@ footer.fixed-bottom {
     color: var(--global-footer-link-color);
 
     &:hover {
-      color: var(--global-theme-color);
+      color: var(--global-accent-color);
       text-decoration: none;
     }
   }

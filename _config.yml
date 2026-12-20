@@ -6,7 +6,7 @@ title: blank # the website title (if blank, full name will be used instead)
 first_name: Liangcheng
 middle_name: 
 last_name: Liu
-email: liulc2022@mail.sustech.edu.cn
+email: liangchengliu@u.nus.edu
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   My personal webpage. Based on [*folio](https://github.com/bogoli/-folio) design.
 footer_text: >
