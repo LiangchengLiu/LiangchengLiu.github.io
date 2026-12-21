@@ -1,97 +1,160 @@
+---
 - title: General Information
   type: map
   contents:
-    - name: Full Name
-      value: Liangcheng Liu
-    - name: Date of Birth
-      value: 14th August 2004
-    - name: Languages
-      value: Chinese, English
-
+  - name: Full Name
+    value: Liangcheng Liu
+  - name: Email
+    value: <a href="mailto:liangchengliu@u.nus.edu">liangchengliu@u.nus.edu</a>
+  - name: Phone
+    value: "+86 173-5360-6921"
 - title: Education
   type: time_table
   contents:
-    - title: PhD
-      institution: University of Zurich, Zurich, Switzerland
-      year: 1905
-      description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: Federal teaching diploma
-      institution: Eidgenössische Technische Hochschule, Zurich, Switzerland
-      year: 1900
-      description:
-        - Description 1.
-        - Description 2.
-
-- title: Experience
-  type: time_table
-  contents:
-    - title: Professor of Theoretical Physics
-      institution: Institute for Advanced Study, Princeton University
-      year: 1933 - 1955
-      description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: Visiting Professor
-      institution: California Institute of Technology, Pasadena, California, US
-      year: 1933
-      description:
-        - Description 1.
-        - Description 2.
-
-    - title: Director
-      institution: Kaiser Wilhelm Institute for Physics, Berlin, Germany.
-      year: 1917-1933
-
-    - title: Professor of Theoretical Physics
-      institution: Karl-Ferdinand University, Prague, Czechoslovakia
-      year: 1911 - 1917
-      description:
-
-    - title: Associate Professor of Theoretical Physics
-      institution: University of Zurich, Zurich, Switzerland
-      year: 1909 - 1911
-
-- title: Open Source Projects
-  type: time_table
-  contents:
-    - title: <a href="https://github.com/alshedivat/al-folio">al-folio</a>
-      year: 2015-now
-      description: A beautiful, simple, clean, and responsive Jekyll theme for academics.
-
-- title: Honors and Awards
-  type: time_table
-  contents:
-    - year: 1921
-      items: 
-        - Nobel Prize in Physics 
-        - Matteucci Medal
-    - year: 2029
-      items: 
-        - Max Planck Medal
-
-- title: Academic Interests
-  type: nested_list
-  contents:
-    - title: Topic 1.
-      items: 
-        - Description 1.
-        - Description 2.
-    - title: Topic 2.
-      items:
-        - Description 1.
-        - Description 2.
-
-- title: Other Interests
+  - title: Master of Science in Electrical Engineering
+    institution: National University of Singapore (NUS)
+    location: Singapore
+    year: 2026.08–2027.06
+    description:
+    - 'Expected graduation: June 2027'
+    - 'Core courses: Linear Systems, Computer Control Systems, Electromagnetic Wave
+      Theory, Pattern Recognition, and Selected Topics in Industrial Control & Instrumentation'
+  - title: Bachelor of Engineering in Automation
+    institution: Southern University of Science and Technology (SUSTech)
+    location: Shenzhen, China
+    year: 2022.09–2026.06
+    description:
+    - 'GPA: 3.57/4.0 (Freshman: 3.37, Sophomore: 3.66, Junior: 3.70, Senior: 3.55)'
+    - 'Core courses: System Modeling and Simulation (A+), Multi-variable Control and
+      Applications (A), Computer Vision and Application (A−), Mathematical Foundations
+      of Control Engineering (A−), Digital Circuits, Feedback Control Theory, Data
+      Structures and Algorithm Analysis B, System Identification and Adaptive Control,
+      Analog Circuits, Artificial Intelligence and Machine Learning, Signals and Linear
+      System Analysis, and Intelligent Sensors and Signal Processing.'
+  - title: Summer Exchange
+    institution: St Antony’s College, University of Oxford
+    location: Oxford, UK
+    year: 2023.07–2023.08
+    description:
+    - 'Course: Artificial Intelligence and Machine Learning (4.0/4.0)'
+- title: Publications
   type: list
   contents:
-    - <u>Hobbies:</u> Hobby 1, Hobby 2, etc.
+  - L. Liu (first author), Z. Zhuang, L. Chen, and M. Z. Almuzakki. <strong>Modeling,
+    Control and Simulation of Four UAVs Rigidly Connected via a Cross-Shaped Rod</strong>.
+    <em>2025 IEEE International Conference on Unmanned Systems (ICUS), Changzhou,
+    China</em>. pp. 1904–1909. <a href="https://doi.org/10.1109/ICUS66297.2025.11295392">DOI</a>
+    · <a href="/assets/pdf/ICUS2025.pdf">PDF</a>
+  - Y. Xu, L. Liu (second author), and Y. Chen. <strong>Making UAVs Perform Power-Line
+    Inspection by Leaping Like Frogs Between Drone Nests</strong>. <em>2026 IEEE 8th
+    International Conference on Robotics, Intelligent Control and Artificial Intelligence
+    (RICAI), Shenzhen, China</em>. Accepted for publication. <a href="/assets/pdf/leapfrog-inspection-2026.pdf">PDF</a>
+- title: Research Experience
+  type: time_table
+  contents:
+  - title: Route Planning for UAVs Performing Leapfrog Inspection along Power Lines
+    year: 2026.07–2026.11
+    description:
+    - Established a three-dimensional UAV energy model accounting for horizontal wind,
+      altitude differences, and flight speed constraints.
+    - Developed a closed-route optimization algorithm using task-chain compression,
+      local search, progressive splitting, and branch-and-cut.
+    - Designed a dynamic programming approach for drone nest placement and balanced
+      sortie allocation.
+    - Implemented the framework in Python and SCIP, attaining full coverage of 141
+      power-line segments in six energy-balanced sorties with a total energy consumption
+      of 1429.08 Wh in numerical simulations.
+    maindescription: Energy-efficient power-line inspection between multiple drone
+      nests.
+    linkitems:
+    - link: "/assets/pdf/leapfrog-inspection-2026.pdf"
+      linkname: Paper
+  - title: Dynamic Modeling and Cable Tension Estimation for Multi-Quadrotor Lifting
+      Systems
+    year: 2025.12–2026.05
+    description:
+    - Derived single-quadrotor translational and rotational dynamics using the Euler–Lagrange
+      method, including the mapping from rotor speeds to thrust and body torques.
+    - Constructed a coupled multi-quadrotor and rigid-payload dynamic model incorporating
+      cable directions, tension forces, and motion constraints.
+    - Proposed online tension estimation via dynamic inversion using quadratic throttle-to-thrust
+      fitting and IMU specific force and attitude measurements, without extra force
+      sensors.
+    - Implemented the algorithm in ROS and validated it through Gazebo circular-flight
+      simulations and single-quadrotor flight experiments under stable lifting and
+      large-amplitude payload oscillations.
+    maindescription: Undergraduate thesis research on cooperative lifting and online
+      cable tension estimation.
+  - title: Modeling, Control and Simulation of Four Rigidly Connected UAVs
+    year: 2024.09–2025.03
+    description:
+    - Proposed a rigidly connected four-quadrotor system and derived its dynamic model
+      using the Euler–Lagrange method.
+    - Designed minimum-norm speed allocation for 16 motors to coordinate load distribution
+      and minimize energy consumption.
+    - Developed cascaded PD controllers for position tracking and attitude regulation.
+    - Built a MATLAB simulation model to evaluate system stability and coordinated
+      control under multi-UAV coupling.
+    maindescription: Cooperative flight of four quadrotors connected by a cross-shaped
+      rigid rod.
+    linkitems:
+    - link: "/assets/pdf/ICUS2025.pdf"
+      linkname: Paper
+  - title: Program Design for Interactive Intelligent Image Cropping and Extraction
+    year: 2025.03–2025.04
+    description:
+    - Used the Sobel operator to extract image gradients and construct a cost map.
+    - Applied Dijkstra’s algorithm to find minimum-cost paths from user-selected seed
+      points to the cursor.
+    - Implemented a JavaFX interface with image loading, real-time path tracking,
+      cursor snapping, image extraction, and saving.
+  - title: Human Eye Image Classification Based on Deep Learning and Machine Learning
+    year: 2024.05–2024.07
+    description:
+    - Extracted fundus-image features using a pretrained ResNet18 model and classified
+      them using SVM and KNN.
+    - Trained ResNet18 independently and compared it against traditional machine learning
+      models.
+    - Evaluated classification performance using accuracy, AUC, and ROC curves.
+- title: Work Experience
+  type: time_table
+  contents:
+  - title: Information Management Department Intern
+    institution: ZTE Corporation
+    location: Shenzhen, China
+    year: 2025.08–2025.09
+    description:
+    - Studied application system lifecycle management, including planning, deployment,
+      operation, and decommissioning.
+    - Developed Python scripts to scan IP addresses and identify high-risk ports and
+      services as part of Internet exposure management.
+    - Supported online dashboard development, data integration, and security visualization.
+    - Coordinated cross-department issue remediation and maintained operation and
+      rectification records.
+- title: Honors & Awards
+  type: time_table
+  contents:
+  - title: Outstanding Undergraduate Thesis Award
+    institution: SUSTech
+    year: 2025–2026
+    description:
+    - 'Graduation project: UAV Suspended Load Control System.'
+  - title: Academic Star Scholarship
+    institution: SUSTech
+    year: 2024–2025
+  - title: Outstanding Individual, Winter Social Practice Program
+    institution: SUSTech
+    year: '2024'
+  - title: Advanced Worker, 8th Sports Meeting
+    institution: SUSTech
+- title: Skills & Interests
+  type: map
+  contents:
+  - name: Programming
+    value: Python, Java, C/C++, LaTeX
+  - name: Developer Tools
+    value: MATLAB, VS Code, IntelliJ IDEA
+  - name: Languages
+    value: Chinese (native), English (fluent)
+  - name: Hobbies
+    value: Badminton, Photography, Cycling
