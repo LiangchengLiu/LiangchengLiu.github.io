@@ -17,26 +17,16 @@
     year: 2026.08–2027.06
     description:
     - 'Expected graduation: June 2027'
-    - 'Core courses: Linear Systems, Computer Control Systems, Electromagnetic Wave
-      Theory, Pattern Recognition, and Selected Topics in Industrial Control & Instrumentation'
   - title: Bachelor of Engineering in Automation
     institution: Southern University of Science and Technology (SUSTech)
     location: Shenzhen, China
     year: 2022.09–2026.06
     description:
     - 'GPA: 3.57/4.0 (Freshman: 3.37, Sophomore: 3.66, Junior: 3.70, Senior: 3.55)'
-    - 'Core courses: System Modeling and Simulation (A+), Multi-variable Control and
-      Applications (A), Computer Vision and Application (A−), Mathematical Foundations
-      of Control Engineering (A−), Digital Circuits, Feedback Control Theory, Data
-      Structures and Algorithm Analysis B, System Identification and Adaptive Control,
-      Analog Circuits, Artificial Intelligence and Machine Learning, Signals and Linear
-      System Analysis, and Intelligent Sensors and Signal Processing.'
   - title: Summer Exchange
     institution: St Antony’s College, University of Oxford
     location: Oxford, UK
     year: 2023.07–2023.08
-    description:
-    - 'Course: Artificial Intelligence and Machine Learning (4.0/4.0)'
 - title: Publications
   type: list
   contents:

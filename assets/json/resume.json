@@ -12,10 +12,7 @@
       "url": "https://www.nus.edu.sg/",
       "startDate": "2026-08",
       "endDate": "2027-06",
-      "area": "Expected graduation: June 2027",
-      "courses": [
-        "Core courses: Linear Systems, Computer Control Systems, Electromagnetic Wave Theory, Pattern Recognition, and Selected Topics in Industrial Control & Instrumentation"
-      ]
+      "area": "Expected graduation: June 2027"
     },
     {
       "institution": "Southern University of Science and Technology (SUSTech)",
@@ -24,10 +21,7 @@
       "url": "https://www.sustech.edu.cn/en/",
       "startDate": "2022-09",
       "endDate": "2026-06",
-      "courses": [
-        "GPA: 3.57/4.0 (Freshman: 3.37, Sophomore: 3.66, Junior: 3.70, Senior: 3.55)",
-        "Core courses: System Modeling and Simulation (A+), Multi-variable Control and Applications (A), Computer Vision and Application (A−), Mathematical Foundations of Control Engineering (A−), Digital Circuits, Feedback Control Theory, Data Structures and Algorithm Analysis B, System Identification and Adaptive Control, Analog Circuits, Artificial Intelligence and Machine Learning, Signals and Linear System Analysis, and Intelligent Sensors and Signal Processing."
-      ]
+      "area": "GPA: 3.57/4.0 (Freshman: 3.37, Sophomore: 3.66, Junior: 3.70, Senior: 3.55)"
     },
     {
       "institution": "St Antony’s College, University of Oxford",
@@ -35,10 +29,7 @@
       "studyType": "Summer Exchange",
       "url": "https://www.sant.ox.ac.uk/",
       "startDate": "2023-07",
-      "endDate": "2023-08",
-      "courses": [
-        "Course: Artificial Intelligence and Machine Learning (4.0/4.0)"
-      ]
+      "endDate": "2023-08"
     }
   ],
   "publications": [
