@@ -1069,13 +1069,13 @@ nav[data-toggle="toc"] {
   max-height: none;
   padding: 0;
   border: 0;
+  outline: none;
   background: transparent;
   overflow: visible;
   cursor: zoom-out;
 
   &::backdrop {
-    background: var(--global-bg-color);
-    opacity: 0.93;
+    background: transparent;
   }
 
   img {
