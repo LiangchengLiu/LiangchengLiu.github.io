@@ -1074,13 +1074,19 @@ nav[data-toggle="toc"] {
   }
 }
 
+.preview.preview-open {
+  visibility: hidden;
+}
+
 .publication-zoom {
-  max-height: none;
+  max-width: 98vw;
+  max-height: 96vh;
+  max-height: 96dvh;
   padding: 0;
   border: 0;
   outline: none;
   background: transparent;
-  overflow: visible;
+  overflow: auto;
   cursor: zoom-out;
 
   &::backdrop {
@@ -1090,10 +1096,8 @@ nav[data-toggle="toc"] {
 
   img {
     display: block;
-    width: 80vw;
-    max-height: 96vh;
-    max-height: 96dvh;
-    object-fit: contain;
+    max-width: none;
+    height: auto;
   }
 }
 
