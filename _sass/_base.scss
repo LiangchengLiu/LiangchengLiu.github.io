@@ -1074,10 +1074,6 @@ nav[data-toggle="toc"] {
   }
 }
 
-.preview.preview-open {
-  visibility: hidden;
-}
-
 .publication-zoom {
   max-width: 98vw;
   max-height: 96vh;
@@ -1098,6 +1094,7 @@ nav[data-toggle="toc"] {
     display: block;
     max-width: none;
     height: auto;
+    border: 1px solid rgba($nus-blue, 0.15);
   }
 }
 

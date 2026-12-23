@@ -31,7 +31,6 @@ $(document).ready(function() {
   previews.forEach((preview) => {
     preview.addEventListener('click', () => {
       activePreview = preview;
-      preview.classList.add('preview-open');
       image.src = preview.src;
       image.alt = preview.alt;
       sizeImage();
@@ -41,7 +40,6 @@ $(document).ready(function() {
   });
   viewer.addEventListener('close', () => {
     window.removeEventListener('resize', sizeImage);
-    activePreview.classList.remove('preview-open');
   });
   viewer.addEventListener('click', () => viewer.close());
   viewer.addEventListener('wheel', () => {
