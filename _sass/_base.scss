@@ -1065,6 +1065,15 @@ nav[data-toggle="toc"] {
   display: none !important;
 }
 
+// The preview column spans the row on phones. Leave the right side for the year.
+@media (max-width: 575.98px) {
+  .publications:not(.awards) h2.bibliography + ol.bibliography .abbr abbr {
+    max-width: max-content;
+    padding-inline: 1rem;
+    margin-bottom: 1rem;
+  }
+}
+
 // Academic year ranges need more room than single publication years.
 @media (max-width: 767px) {
   .publications.awards h2.bibliography {
