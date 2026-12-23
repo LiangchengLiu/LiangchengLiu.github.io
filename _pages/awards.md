@@ -18,7 +18,7 @@ nav_order: 3
             <div class="col col-sm-2 abbr">
               <abbr class="badge rounded w-100">{{ award.institution }}</abbr>
             </div>
-            <div class="col-sm-7">
+            <div class="col-sm-8">
               <div class="title">{{ award.title }}</div>
               {% for detail in award.description %}
                 <div class="periodical"><em>{{ detail }}</em></div>
