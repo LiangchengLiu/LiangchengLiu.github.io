@@ -666,7 +666,8 @@ footer.sticky-bottom {
       li {
         margin-bottom: 1rem;
       
-        .preview {
+        .preview[data-zoomable] {
+          cursor: zoom-in;
         }
       
         .abbr {
@@ -1062,6 +1063,28 @@ nav[data-toggle="toc"] {
 
 .unloaded {
   display: none !important;
+}
+
+.publication-zoom {
+  max-height: none;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  overflow: visible;
+  cursor: zoom-out;
+
+  &::backdrop {
+    background: var(--global-bg-color);
+    opacity: 0.93;
+  }
+
+  img {
+    display: block;
+    width: 80vw;
+    max-height: 96vh;
+    max-height: 96dvh;
+    object-fit: contain;
+  }
 }
 
 .medium-zoom-overlay,
