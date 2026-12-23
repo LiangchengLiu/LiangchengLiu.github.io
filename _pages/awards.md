@@ -3,7 +3,7 @@ layout: page
 title: Awards
 permalink: /awards/
 nav: true
-nav_order: 3
+nav_order: 4
 ---
 
 {% assign honors = site.data.cv | where: "title", "Honors & Awards" | first %}

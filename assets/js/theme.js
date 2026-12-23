@@ -9,7 +9,13 @@ let toggleTheme = (theme) => {
 };
 
 
+const favicon = document.querySelector('link[rel="icon"][data-dark]');
+const lightIcon = favicon && favicon.href;
+
 let setTheme = (theme) => {
+  if (favicon) {
+    favicon.href = theme === "dark" ? favicon.dataset.dark : lightIcon;
+  }
   transTheme();
   setHighlight(theme);
   setGiscusTheme(theme);
