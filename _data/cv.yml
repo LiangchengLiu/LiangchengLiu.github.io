@@ -11,20 +11,18 @@
 - title: Education
   type: time_table
   contents:
-  - title: Master of Science in Electrical Engineering
-    institution: National University of Singapore (NUS)
+  - title: National University of Singapore (NUS)
+    maindescription: Master of Science in Electrical Engineering
     location: Singapore
     year: 2026.08–2027.06
-    description:
-    - 'Expected graduation: June 2027'
-  - title: Bachelor of Engineering in Automation
-    institution: Southern University of Science and Technology (SUSTech)
+  - title: Southern University of Science and Technology (SUSTech)
+    maindescription: Bachelor of Engineering in Automation
     location: Shenzhen, China
     year: 2022.09–2026.06
     description:
     - 'GPA: 3.57/4.0 (Freshman: 3.37, Sophomore: 3.66, Junior: 3.70, Senior: 3.55)'
-  - title: Summer Exchange
-    institution: St Antony’s College, University of Oxford
+  - title: St Antony’s College, University of Oxford
+    maindescription: Summer Exchange
     location: Oxford, UK
     year: 2023.07–2023.08
 - title: Publications
