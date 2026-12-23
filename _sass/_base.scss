@@ -1065,6 +1065,13 @@ nav[data-toggle="toc"] {
   display: none !important;
 }
 
+// Academic year ranges need more room than single publication years.
+@media (max-width: 767px) {
+  .publications.awards h2.bibliography {
+    margin-bottom: 0.5rem;
+  }
+}
+
 .publication-zoom {
   max-height: none;
   padding: 0;
@@ -1075,7 +1082,8 @@ nav[data-toggle="toc"] {
   cursor: zoom-out;
 
   &::backdrop {
-    background: transparent;
+    background: var(--global-bg-color);
+    opacity: 0.2;
   }
 
   img {

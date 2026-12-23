@@ -7,17 +7,26 @@ nav_order: 3
 ---
 
 {% assign honors = site.data.cv | where: "title", "Honors & Awards" | first %}
-<ul class="list-group list-group-flush">
-  {% for award in honors.contents %}
-    <li class="list-group-item px-0 py-3">
-      <div class="d-flex flex-wrap justify-content-between align-items-baseline">
-        <h5 class="font-weight-bold mr-3 mb-1">{{ award.title }}</h5>
-        {% if award.year %}<span class="text-nowrap">{{ award.year }}</span>{% endif %}
-      </div>
-      <div>{{ award.institution }}</div>
-      {% for detail in award.description %}
-        <div class="small">{{ detail }}</div>
+{% assign groups = honors.contents | group_by: "year" %}
+<div class="publications awards">
+  {% for group in groups %}
+    <h2 class="bibliography">{{ group.name | default: "Other" }}</h2>
+    <ol class="bibliography">
+      {% for award in group.items %}
+        <li>
+          <div class="row">
+            <div class="col col-sm-2 abbr">
+              <abbr class="badge rounded w-100">{{ award.institution }}</abbr>
+            </div>
+            <div class="col-sm-7">
+              <div class="title">{{ award.title }}</div>
+              {% for detail in award.description %}
+                <div class="periodical"><em>{{ detail }}</em></div>
+              {% endfor %}
+            </div>
+          </div>
+        </li>
       {% endfor %}
-    </li>
+    </ol>
   {% endfor %}
-</ul>
+</div>
