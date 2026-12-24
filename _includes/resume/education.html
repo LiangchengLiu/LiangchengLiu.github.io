@@ -1,6 +1,5 @@
 <ul class="card-text font-weight-light list-group list-group-flush">
-  {% assign education = data[1] | sort: 'startDate' | reverse %}
-  {% for content in education %}
+  {% for content in data[1] %}
   <li class="list-group-item">
     <div class="row">
       <div class="col-auto pr-md-0 text-center">
