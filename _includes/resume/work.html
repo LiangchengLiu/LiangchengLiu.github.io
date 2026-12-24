@@ -25,7 +25,9 @@
           {% endif %}
         </h6>
         <h6 class="ml-1 ml-md-4" style="font-size: 0.875rem; font-style: italic;">{{ content.position }}</h6>
-        <h6 class="ml-1 ml-md-4" style="font-size: 0.875rem; font-style: normal;">{{ content.summary }}</h6>
+        {% if content.summary and content.summary != "" %}
+          <h6 class="ml-1 ml-md-4" style="font-size: 0.875rem; font-style: normal;">{{ content.summary }}</h6>
+        {% endif %}
         <ul class="items">
           {% for item in content.highlights %}
           <li>

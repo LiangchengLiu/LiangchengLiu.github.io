@@ -116,7 +116,7 @@
       "startDate": "2025-08",
       "endDate": "2025-09",
       "location": "Shenzhen, China",
-      "summary": "Application lifecycle management and information security governance.",
+      "url": "https://www.zte.com.cn/global/",
       "highlights": [
         "Studied application system lifecycle management, including planning, deployment, operation, and decommissioning.",
         "Developed Python scripts to scan IP addresses and identify high-risk ports and services as part of Internet exposure management.",
