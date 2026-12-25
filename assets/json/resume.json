@@ -148,42 +148,23 @@
       "date": "2022"
     }
   ],
-  "skills": [
+  "volunteer": [
     {
-      "name": "Programming",
-      "keywords": [
-        "Python",
-        "Java",
-        "C/C++",
-        "LaTeX"
+      "organization": "Student Branch of the Red Cross, SUSTech",
+      "position": "Volunteer Department Member",
+      "startDate": "2022-09",
+      "endDate": "2023-09",
+      "highlights": [
+        "Supported emergency response and safety operations at multiple campus events."
       ]
     },
     {
-      "name": "Developer Tools",
-      "keywords": [
-        "MATLAB",
-        "VS Code",
-        "IntelliJ IDEA"
-      ]
-    }
-  ],
-  "languages": [
-    {
-      "language": "Chinese",
-      "fluency": "Native"
-    },
-    {
-      "language": "English",
-      "fluency": "Fluent"
-    }
-  ],
-  "interests": [
-    {
-      "name": "Hobbies",
-      "keywords": [
-        "Badminton",
-        "Photography",
-        "Cycling"
+      "organization": "Student Union of Shuren College, SUSTech",
+      "position": "Project Department Member",
+      "startDate": "2022-09",
+      "endDate": "2023-09",
+      "highlights": [
+        "Helped organize a variety of campus events."
       ]
     }
   ]
