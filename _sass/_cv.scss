@@ -2,6 +2,15 @@
  * CV shared styles
  *****************************/
 
+.cv ul.items > li {
+  list-style-type: disc;
+
+  &::marker {
+    color: var(--global-theme-color);
+    font-size: 0.9em;
+  }
+}
+
 div.container-link-button {
   margin-right: 0.5rem;
 }
